@@ -1,0 +1,1 @@
+{"id": "UC1", "name": "Claims triage and decision support", "scores": {"value": 5, "data": 4, "feasibility": 4, "safety": 3, "adoption": 4}, "gates": {"owner": true, "data_access": true, "human_fallback": true}}

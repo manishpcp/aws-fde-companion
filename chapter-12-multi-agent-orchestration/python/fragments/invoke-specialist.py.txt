@@ -1,0 +1,8 @@
+    def _ask(self, system_prompt: str, schema: type[BaseModel], facts: dict):
+        # A new Agent per call, so one claim's text never reaches the next.
+        agent = Agent(
+            model=self._model, system_prompt=system_prompt, callback_handler=None
+        )
+        result = agent(json.dumps(facts), structured_output_model=schema)
+        usage = result.metrics.accumulated_usage
+        return result.structured_output.model_dump(), usage["totalTokens"]

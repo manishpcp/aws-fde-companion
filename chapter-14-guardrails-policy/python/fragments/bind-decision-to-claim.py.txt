@@ -1,0 +1,3 @@
+            # One run handles one claim: stop cross-claim actions.
+            if call["name"] == "record_decision" and args.get("claim_id") != claim_id:
+                return escalate("Agent tried to decide a different claim")

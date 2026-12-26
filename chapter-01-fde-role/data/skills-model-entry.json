@@ -1,0 +1,1 @@
+{"id": "T1", "domain": "Trust", "name": "Evaluate AI behaviour", "target": 3, "weight": 3, "chapters": [15], "proof": "A golden set of 20 cases and a pass threshold that blocks a bad change"}

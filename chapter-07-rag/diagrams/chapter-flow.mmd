@@ -1,0 +1,18 @@
+flowchart LR
+    subgraph Ingestion
+        D[Policy documents in S3] --> C[Chunk]
+        C --> E[Embed]
+        E --> V[(S3 Vectors index)]
+    end
+    subgraph Query
+        Q[Question] --> QE[Embed question]
+        QE --> S[Similarity search]
+        V --> S
+        Q --> K[Keyword search]
+        K --> F[Fuse rankings]
+        S --> F
+        F --> R[Rerank]
+        R --> P[Prompt with sources]
+        P --> M[Foundation model]
+        M --> A[Answer with citations]
+    end

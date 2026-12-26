@@ -1,0 +1,5 @@
+    @tool
+    def record_decision(claim_id: str, decision: str, reason: str) -> dict:
+        """Record approved or needs_human for a claim, with the reason."""
+        return api.post_decision(claim_id, decision, reason, "agent",
+                                 f"agent-{claim_id}")

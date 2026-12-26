@@ -1,0 +1,10 @@
+{
+  "golden_match_percent": 100.0,
+  "results": {
+    "MF-CLM-000001": "approved",
+    "MF-CLM-000002": "needs_human",
+    "MF-CLM-000003": "approved",
+    "MF-CLM-000004": "needs_human",
+    "MF-CLM-000005": "approved"
+  }
+}

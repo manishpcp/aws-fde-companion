@@ -1,0 +1,12 @@
+flowchart TD
+    A[Inventory every operable component] --> B[Assign customer owner and backup]
+    B --> C[Grant a limited operator role]
+    C --> D[Write one runbook per likely event]
+    D --> E[Customer runs a drill while FDE observes]
+    E --> F{Passed without help?}
+    F -- No --> G[Fix runbook, access or design]
+    G --> E
+    F -- Yes --> H{All components drilled?}
+    H -- No --> E
+    H -- Yes --> I[Sign exit criteria and remove FDE access]
+    I --> J[Review adoption after 30 days]

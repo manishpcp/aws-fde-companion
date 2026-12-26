@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant C as Caller
+    participant R as AgentCore Runtime
+    participant A as Agent in session microVM
+    participant M as AgentCore Memory
+    participant B as Bedrock model
+    participant D as Decisions table
+    C->>R: invoke(session ID, actor, prompt)
+    R->>A: POST /invocations
+    A->>M: list events, search preferences
+    A->>B: prompt, history, tool definitions
+    B-->>A: tool request
+    A->>D: conditional write
+    A->>B: tool result
+    B-->>A: reply
+    A->>M: save the turn
+    A-->>C: reply through Runtime

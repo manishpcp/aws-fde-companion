@@ -1,0 +1,14 @@
+{
+  "id": "R-02",
+  "risk": "Decision history is altered or deleted",
+  "likelihood": 2,
+  "impact": 5,
+  "residual_likelihood": 1,
+  "residual_impact": 5,
+  "owner": "Dev Malhotra",
+  "checks": [
+    "object_lock",
+    "trail_intact"
+  ],
+  "references": "DPDP Rule 6; GDPR Art. 5(2)"
+}

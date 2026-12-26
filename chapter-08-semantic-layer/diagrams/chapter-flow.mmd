@@ -1,0 +1,12 @@
+flowchart LR
+    S3[(Files in S3)] --> CAT[Glue Data Catalog]
+    CAT --> DQ{Quality rules pass?}
+    DQ -- No --> FIX[Data owner fixes]
+    DQ -- Yes --> ATH[Athena workgroup]
+    Q[Plain English question] --> P[Prompt builder]
+    SL[Semantic layer file] --> P
+    P --> M[Model on Bedrock]
+    M --> G{SQL guard}
+    G -- Blocked --> STOP[Refuse]
+    G -- Allowed --> ATH
+    ATH --> A[Rows and SQL shown to user]

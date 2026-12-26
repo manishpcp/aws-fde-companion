@@ -1,0 +1,14 @@
+flowchart LR
+    C[Caller or canary] --> L[Claims agent on Lambda]
+    L --> B[Amazon Bedrock]
+    L --> T[Tools]
+    L -- spans --> X[CloudWatch traces]
+    L -- JSON logs --> G[CloudWatch Logs]
+    G -- embedded metrics --> M[CloudWatch metrics]
+    M --> D[Dashboard]
+    M --> A[Alarms]
+    A --> S[SNS topic]
+    S --> H[On-call person]
+    H --> R[Runbook]
+    R --> P[Fault parameter or rollback]
+    P --> L

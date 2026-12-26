@@ -1,0 +1,10 @@
+flowchart TD
+    A[Claim received] --> T[Triage<br/>code rules + model]
+    T -->|hard rules pass| F[Fraud check<br/>code signals + model]
+    T -->|hard rule fails| G[Approval gate<br/>code only]
+    F --> G
+    G -->|eligible, no concerns, up to INR 25,000| Y[approved]
+    G -->|anything else| Q[under_review queue]
+    Q --> H[Named person decides]
+    H --> Y
+    H --> N[rejected]

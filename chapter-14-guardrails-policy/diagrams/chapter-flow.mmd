@@ -1,0 +1,12 @@
+flowchart LR
+    C[Customer text] --> A[Agent code]
+    A -->|tool call| G[AgentCore Gateway]
+    P[Cedar policy engine] --- G
+    G -->|allowed calls| L[Claims API]
+    L -->|tool result| G
+    G --> A
+    A -->|screen result| R[Bedrock Guardrail]
+    R -->|safe text| M[Model]
+    R -->|blocked| H[Human review]
+    M -->|proposed call| A
+    L --> D[(Decisions)]

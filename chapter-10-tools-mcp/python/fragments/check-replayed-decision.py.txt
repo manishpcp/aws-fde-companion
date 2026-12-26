@@ -1,0 +1,5 @@
+        # A replay must be answered before the status check, or a retry would fail.
+        fingerprint = f"{claim_id}|{decision}|{decided_by}"
+        previous = self.store.get_idempotent(idempotency_key)
+        if previous:
+            return self._replay(previous, fingerprint)

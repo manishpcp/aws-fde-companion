@@ -1,0 +1,9 @@
+    def run_check(case, name, call):
+        try:
+            case[name], tokens = call()
+            case["tokens"] += tokens
+        except Exception as error:  # fail closed: a person takes over
+            log.warning(
+                "%s failed for %s: %s",
+                name, case["claim"]["claim_id"], type(error).__name__,
+            )

@@ -1,0 +1,4 @@
+    if key in cache:
+        return {**cache[key], "source": "recorded answer"}
+    return {"names_items": False, "source": "no answer",
+            "summary": "The model is unavailable. A person must read this claim."}

@@ -1,0 +1,12 @@
+flowchart LR
+  A[Claims agent] -->|proposed decision| B{Authority check<br/>POL-04}
+  B -->|refused| C[Human handler]
+  B -->|allowed| D[Hash-chained record]
+  C -->|decision| D
+  D --> E[(S3 Object Lock bucket)]
+  E --> F[Trail verifier]
+  G[Risk register] --> H[Control checks]
+  F --> H
+  E --> H
+  H --> I[Evidence report]
+  I --> J[Owner sign-off]

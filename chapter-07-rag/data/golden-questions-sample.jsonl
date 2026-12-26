@@ -1,0 +1,3 @@
+{"id": "Q01", "question": "My parcel never turned up. When is it treated as lost?", "expected": ["POL-03"]}
+{"id": "Q07", "question": "What does POL-04 say?", "expected": ["POL-04"]}
+{"id": "Q11", "question": "What is the compensation rate for delayed air freight to Brazil?", "expected": []}

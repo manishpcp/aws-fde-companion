@@ -1,0 +1,6 @@
+    response = client.converse(
+        modelId=os.environ["MODEL_ID"],
+        system=[{"text": build_system_prompt(layer)}],
+        messages=[{"role": "user", "content": [{"text": question}]}],
+        inferenceConfig={"maxTokens": 500, "temperature": 0},
+    )

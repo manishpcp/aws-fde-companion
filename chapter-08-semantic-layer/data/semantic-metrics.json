@@ -1,0 +1,6 @@
+{
+  "metrics": {
+    "days_late": "date_diff('day', shipments.expected_delivery, shipments.delivered_at)",
+    "days_from_delivery_to_filing": "date_diff('day', shipments.delivered_at, claims.filed_at)"
+  }
+}

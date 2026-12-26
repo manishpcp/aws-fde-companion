@@ -1,0 +1,10 @@
+{
+  "statusCode": 200,
+  "replayed": false,
+  "return_id": "MF-RET-000003",
+  "decision": "needs_human",
+  "reason": "Failed checks: OVER_LIMIT",
+  "checks_failed": ["OVER_LIMIT"],
+  "decided_by": "agent",
+  "usage": {"inputTokens": 0, "outputTokens": 0}
+}

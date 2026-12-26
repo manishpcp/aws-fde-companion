@@ -1,0 +1,15 @@
+flowchart TD
+    A[Claim ID] --> B[Agent loop: model picks next step]
+    B --> C[get_claim]
+    B --> D[get_shipment]
+    B --> E[search_policy]
+    C --> B
+    D --> B
+    E --> B
+    B --> F[record_decision]
+    F --> G{Code guard: allowed?}
+    G -- approved and every check passes --> H[approved]
+    G -- needs_human --> I[under_review: a person decides]
+    G -- anything else --> J[Refused, reason returned to agent]
+    J --> B
+    B -- turn limit or no decision --> I

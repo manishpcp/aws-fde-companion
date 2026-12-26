@@ -1,0 +1,13 @@
+flowchart TD
+    A[Return request] --> B{Already decided?}
+    B -- yes --> C[Replay saved record]
+    B -- no --> D{Rule checks pass?}
+    D -- no --> H[needs_human]
+    D -- yes --> E{Guardrail passes?}
+    E -- no --> H
+    E -- yes --> F[Model reads and calls tools]
+    F --> G{Gate}
+    G -- approved and eligible --> I[approved]
+    G -- anything else --> H
+    H --> J[(Decision table)]
+    I --> J

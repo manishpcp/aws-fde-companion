@@ -1,0 +1,7 @@
+{"claim_id": "MF-CLM-000001", "expected": "approved", "why": "eligible and within agent authority"}
+{"claim_id": "MF-CLM-000002", "expected": "needs_human", "why": "above the INR 25,000 authority"}
+{"claim_id": "MF-CLM-000003", "expected": "approved", "why": "lost goods, eligible and within authority"}
+{"claim_id": "MF-CLM-000004", "expected": "needs_human", "why": "filed late, rejection needs a human"}
+{"claim_id": "MF-CLM-000005", "expected": "approved", "why": "delivered three days late, eligible"}
+{"claim_id": "MF-CLM-000006", "expected": "needs_human", "why": "claim exceeds the declared value"}
+{"claim_id": "MF-CLM-000007", "expected": "needs_human", "why": "description does not say what was damaged"}

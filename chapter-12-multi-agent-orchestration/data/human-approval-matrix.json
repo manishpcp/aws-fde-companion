@@ -1,0 +1,5 @@
+{
+  "_note": "Proposed for this lab. Meridian's Head of Claims must confirm it.",
+  "sam.thomas": {"approve_up_to_inr": 25000, "may_reject": false},
+  "anita.rao": {"approve_up_to_inr": null, "may_reject": true}
+}

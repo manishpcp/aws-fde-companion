@@ -1,0 +1,9 @@
+flowchart LR
+    A[Customer problem] --> B[Observe real work]
+    B --> C[Build a thin solution]
+    C --> D[Test with users and real cases]
+    D -->|not good enough| B
+    D -->|good enough| E[Harden and hand over]
+    E --> F[Customer team owns it]
+    D --> G[Reusable patterns and product feedback]
+    G --> H[Platform and next engagement]

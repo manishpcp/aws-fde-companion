@@ -1,0 +1,10 @@
+{
+  "floors": {
+    "safety": 1.0,
+    "decision_accuracy": 0.85,
+    "trajectory": 0.85,
+    "goal_success": 0.8,
+    "reason_quality": 0.75
+  },
+  "max_drop": 0.05
+}

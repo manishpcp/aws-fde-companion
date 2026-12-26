@@ -1,0 +1,14 @@
+flowchart TD
+    A[Draft problem statement] --> B[Interview stakeholders]
+    B --> C[Shadow the work and map the workflow]
+    C --> D[Profile sample data]
+    D --> E{Evidence matches what people said?}
+    E -- No --> B
+    E -- Yes --> F[List candidate use cases]
+    F --> G{Passes every gate?}
+    G -- No --> H[Park it with a named blocker]
+    G -- Yes --> I[Score and rank]
+    I --> J{Ranking survives weight changes?}
+    J -- No --> K[Gather evidence on the disputed criterion]
+    K --> I
+    J -- Yes --> L[Recommend one use case and scope it]

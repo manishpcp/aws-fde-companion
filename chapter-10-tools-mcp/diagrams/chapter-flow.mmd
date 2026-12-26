@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant A as Agent (MCP client)
+    participant G as AgentCore Gateway
+    participant L as Tool Lambda
+    participant D as Claims store
+    A->>G: tools/list (SigV4 signed)
+    G-->>A: names, descriptions, schemas
+    A->>G: tools/call record_decision
+    G->>L: invoke with arguments
+    L->>L: validate, set actor and key
+    L->>D: transaction: key and status
+    D-->>L: saved, or condition failed
+    L-->>G: result or error code
+    G-->>A: tool result

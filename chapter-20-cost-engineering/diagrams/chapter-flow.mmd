@@ -1,0 +1,11 @@
+flowchart TD
+    A[Claim] --> B{Rules pass?}
+    B -- No --> H[Needs human]
+    B -- Yes --> C{Loss or delay?}
+    C -- Yes --> P[Approve]
+    C -- No --> S[Small model checks description]
+    S -- Specific --> P
+    S -- Not specific --> H
+    S -- Unsure or invalid --> L[Larger model]
+    L -- Specific --> P
+    L -- Otherwise --> H

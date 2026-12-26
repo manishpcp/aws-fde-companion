@@ -1,0 +1,5 @@
+{
+  "_note": "Illustrative USD per million tokens for the worked example. Use the applicable AWS rates for a bill estimate.",
+  "small": {"input": 0.035, "output": 0.14, "cache_read": 0.00875, "cache_write": 0.035},
+  "large": {"input": 0.33, "output": 2.75, "cache_read": 0.0825, "cache_write": 0.33}
+}

@@ -1,0 +1,15 @@
+    def record(self, claim_id, outcome):
+        if outcome["decision"] not in ("approved", "needs_human"):
+            raise ValueError("the agent may only approve or refer")
+        status = "approved" if outcome["decision"] == "approved" else "under_review"
+        item = {"claim_id": claim_id, "decision": outcome["decision"],
+                "reason": outcome["reason"], "decided_by": "agent",
+                "status": status, "idempotency_key": f"demo-{claim_id}"}
+        try:
+            self.table.put_item(
+                Item=item, ConditionExpression="attribute_not_exists(claim_id)")
+        except ClientError as err:
+            if err.response["Error"]["Code"] != "ConditionalCheckFailedException":
+                raise
+            return self.get(claim_id)
+        return item

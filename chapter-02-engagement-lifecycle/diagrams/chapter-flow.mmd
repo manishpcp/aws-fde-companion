@@ -1,0 +1,17 @@
+flowchart LR
+    D[Discover] --> G1{Exit criteria met?}
+    G1 -- yes --> P[Prototype]
+    G1 -- no --> D
+    G1 -- stop --> X[Close with findings]
+    P --> G2{Exit criteria met?}
+    G2 -- yes --> H[Harden]
+    G2 -- no --> P
+    G2 -- wrong problem --> D
+    G2 -- stop --> X
+    H --> G3{Exit criteria met?}
+    G3 -- yes --> O[Hand over]
+    G3 -- no --> H
+    G3 -- stop --> X
+    O --> G4{Customer can run it?}
+    G4 -- yes --> E[Engagement ends]
+    G4 -- no --> O

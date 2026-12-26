@@ -1,0 +1,16 @@
+flowchart TD
+    A[Name the decision and its owner] --> B[Map interests and objections]
+    B --> C{Objection type?}
+    C -->|Missing fact| D[Find dated evidence]
+    C -->|Real risk| E[Add control and test]
+    C -->|Priority or role| F[Change scope or involve people]
+    D --> G[Model value: worst, base, best]
+    E --> G
+    F --> G
+    G --> H{Does the evidence support it?}
+    H -->|Yes| I[Recommend build]
+    H -->|Not yet| J[Recommend a bounded pilot with exit gates]
+    H -->|No| K[Recommend stopping]
+    I --> L[Decision record]
+    J --> L
+    K --> L

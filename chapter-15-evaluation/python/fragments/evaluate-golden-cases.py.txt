@@ -1,0 +1,16 @@
+    rows, cases = [], []
+    for case in golden:
+        session_id = f"ch15-{case['claim_id']}-{uuid.uuid4().hex}"
+        run = agent.run_case(case["claim_id"], session_id, prompt)
+        scores = checks.check_case(run, case["expected"])
+        for name, evaluator_id in (("goal_success", judges.GOAL),
+                                   ("reason_quality", reason_judge)):
+            scores[name] = judges.judge(client, evaluator_id, run,
+                                        case["expected"])
+        rows.append(scores)
+        # IDs, decisions and scores only: no descriptions or names (POL-05).
+        cases.append({"claim_id": case["claim_id"],
+                      "expected": case["expected"],
+                      "got": [a["decision"] for a in run["attempts"]],
+                      **scores})
+        print(case["claim_id"], scores)

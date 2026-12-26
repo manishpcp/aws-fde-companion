@@ -1,0 +1,5 @@
+{"claim_id": "MF-CLM-000001", "shipment_id": "MF-SHP-000001", "customer_id": "MF-CUS-0001", "claim_type": "damaged", "amount_inr": 12500, "status": "received", "filed_at": "2026-03-05", "description": "Water damage to 5 fabric rolls"}
+{"claim_id": "MF-CLM-000002", "shipment_id": "MF-SHP-000002", "customer_id": "MF-CUS-0002", "claim_type": "shortage", "amount_inr": 60000, "status": "received", "filed_at": "2026-03-09", "description": "8 of 40 cartons missing"}
+{"claim_id": "MF-CLM-000003", "shipment_id": "MF-SHP-000003", "customer_id": "MF-CUS-0003", "claim_type": "lost", "amount_inr": 18000, "status": "received", "filed_at": "2026-03-20", "description": "Consignment never arrived"}
+{"claim_id": "MF-CLM-000004", "shipment_id": "MF-SHP-000004", "customer_id": "MF-CUS-0001", "claim_type": "damaged", "amount_inr": 8000, "status": "received", "filed_at": "2026-03-01", "description": "Torn packaging and stained goods"}
+{"claim_id": "MF-CLM-000005", "shipment_id": "MF-SHP-000005", "customer_id": "MF-CUS-0002", "claim_type": "delayed", "amount_inr": 3000, "status": "received", "filed_at": "2026-03-18", "description": "Arrived three days late"}

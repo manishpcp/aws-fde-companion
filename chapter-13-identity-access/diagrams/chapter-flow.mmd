@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant S as Sam
+    participant A as Agent (IAM role)
+    participant I as AgentCore Identity
+    participant C as Cognito
+    participant P as Claims API
+    S->>C: Sign in
+    C-->>S: User access token
+    S->>A: Request, with user token
+    A->>I: Workload token for this user
+    I-->>A: Workload access token
+    A->>I: Agent token, one scope
+    I->>C: Client credentials
+    C-->>I: Scoped agent token
+    I-->>A: Scoped agent token
+    A->>P: Agent token and user token
+    P->>C: Is the user token live?
+    P->>P: Group, eligibility, limit
+    P-->>A: Allow or refuse, with reason

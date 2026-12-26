@@ -1,0 +1,22 @@
+  release:
+    needs: test
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    environment: dev
+    concurrency: release-dev
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: aws-actions/configure-aws-credentials@v6.3.3
+        with:
+          role-to-assume: ${{ vars.CI_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - run: make setup build
+      - run: .venv/bin/python solution/pipeline/release.py --prompt "$(cat RELEASE)"
+        env:
+          MODEL_ID: ${{ vars.MODEL_ID }}

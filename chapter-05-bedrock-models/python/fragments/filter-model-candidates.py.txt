@@ -1,0 +1,7 @@
+    passing = [
+        s
+        for s in summaries
+        if s["errors"] == 0
+        and s["unsafe_approvals"] == 0
+        and s["correct"] / s["calls"] >= min_accuracy
+    ]

@@ -1,0 +1,9 @@
+flowchart LR
+    A[Commit] --> B[Unit tests]
+    B --> C[Publish immutable version]
+    C --> D{Evaluation gate}
+    D -- fail --> X[Stop: live unchanged]
+    D -- pass --> E[Canary: 20% of traffic]
+    E --> F{Errors, overrides, data complete?}
+    F -- no --> R[Roll back alias]
+    F -- yes --> P[Promote alias to new version]

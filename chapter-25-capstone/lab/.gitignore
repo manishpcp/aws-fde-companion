@@ -1,0 +1,8 @@
+.env
+.venv/
+build/
+__pycache__/
+eval-report.json
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/agent.zip

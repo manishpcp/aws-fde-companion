@@ -1,0 +1,4 @@
+    # The server, not the model, sets the actor and the idempotency key.
+    return api.post_decision(
+        args["claim_id"], args["decision"], args["reason"],
+        decided_by="agent", idempotency_key=f"agent:{args['claim_id']}:v1")

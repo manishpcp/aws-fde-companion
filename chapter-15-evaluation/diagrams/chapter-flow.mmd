@@ -1,0 +1,12 @@
+flowchart LR
+    G[Golden set] --> R[Run agent once per case]
+    R --> T[Tool calls and decisions]
+    R --> S[OpenTelemetry spans]
+    T --> C[Code checks]
+    S --> J[AgentCore Evaluate]
+    C --> M[Metric averages]
+    J --> M
+    B[Floors and baseline] --> D{Gate}
+    M --> D
+    D -->|pass| P[Release]
+    D -->|fail| F[Block and report]

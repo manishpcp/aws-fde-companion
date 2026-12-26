@@ -1,0 +1,4 @@
+            try:
+                safe = check(raw, "INPUT")
+            except Blocked:
+                return escalate("Guardrail blocked a tool result")

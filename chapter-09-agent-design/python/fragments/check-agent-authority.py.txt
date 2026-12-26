@@ -1,0 +1,9 @@
+    def _check_agent_authority(self, claim: dict, decision: str) -> None:
+        if decision == "rejected":
+            raise Refused("POL-04: the agent can never reject; use needs_human")
+        if decision == "approved":
+            failures = eligibility_failures(claim, self.get_shipment(claim["shipment_id"]))
+            if claim["amount_inr"] > APPROVAL_LIMIT_INR:
+                failures.append("POL-04: amount is above the agent limit")
+            if failures:
+                raise Refused("; ".join(failures) + "; use needs_human")

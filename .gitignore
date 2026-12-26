@@ -1,0 +1,20 @@
+# Local configuration and caches
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Terraform state and generated lab outputs
+build/
+dist/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.zip
+crash.log
+eval-report.json
+results/

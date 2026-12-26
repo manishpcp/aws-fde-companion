@@ -1,0 +1,6 @@
+                {"Put": {
+                    "TableName": self.table.name,
+                    "Item": {"pk": f"idem#{key}", "fingerprint": fingerprint,
+                             "response": response},
+                    "ConditionExpression": "attribute_not_exists(pk)",
+                }},

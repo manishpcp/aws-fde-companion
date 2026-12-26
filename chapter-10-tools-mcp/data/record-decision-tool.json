@@ -1,0 +1,9 @@
+  {
+    "name": "record_decision",
+    "description": "Record the decision on a claim. Changes data. Use approved only for eligible claims up to 25000 INR; otherwise use needs_human. You cannot reject a claim.",
+    "properties": {
+      "claim_id": "Claim ID, format MF-CLM-000001",
+      "decision": "Either approved or needs_human",
+      "reason": "One or two sentences citing policy IDs. No names or other personal data."
+    }
+  }

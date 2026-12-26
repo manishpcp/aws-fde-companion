@@ -1,0 +1,16 @@
+flowchart LR
+    L[Legacy claims system] -->|extract file| I[(S3 inbound)]
+    subgraph VPC[Private subnets, no internet route]
+        A[Adapter Lambda]
+        C[Consumer Lambda]
+    end
+    I --> A
+    A -->|canonical record| S[(S3 canonical)]
+    A -->|bad rows| Q[(S3 quarantine)]
+    A -->|interface endpoint| B{{EventBridge bus}}
+    B --> R[SQS claims queue]
+    B -.->|cannot deliver| D1[Delivery DLQ]
+    R --> C
+    R -.->|fails 3 times| D2[Processing DLQ]
+    C -->|read by pointer| S
+    C -->|conditional write| T[(DynamoDB claims)]

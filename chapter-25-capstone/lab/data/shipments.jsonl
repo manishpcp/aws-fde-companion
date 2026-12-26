@@ -1,0 +1,8 @@
+{"shipment_id": "MF-SHP-000001", "customer_id": "MF-CUS-0001", "declared_value_inr": 40000, "expected_delivery": "2026-03-02", "delivered_at": "2026-03-02"}
+{"shipment_id": "MF-SHP-000002", "customer_id": "MF-CUS-0002", "declared_value_inr": 120000, "expected_delivery": "2026-03-05", "delivered_at": "2026-03-06"}
+{"shipment_id": "MF-SHP-000003", "customer_id": "MF-CUS-0003", "declared_value_inr": 18000, "expected_delivery": "2026-03-10", "delivered_at": null}
+{"shipment_id": "MF-SHP-000004", "customer_id": "MF-CUS-0001", "declared_value_inr": 22000, "expected_delivery": "2026-02-01", "delivered_at": "2026-02-01"}
+{"shipment_id": "MF-SHP-000005", "customer_id": "MF-CUS-0002", "declared_value_inr": 9000, "expected_delivery": "2026-03-12", "delivered_at": "2026-03-15"}
+{"shipment_id": "MF-SHP-000006", "customer_id": "MF-CUS-0001", "declared_value_inr": 30000, "expected_delivery": "2026-03-16", "delivered_at": "2026-03-16"}
+{"shipment_id": "MF-SHP-000007", "customer_id": "MF-CUS-0003", "declared_value_inr": 50000, "expected_delivery": "2026-03-17", "delivered_at": "2026-03-17"}
+{"shipment_id": "MF-SHP-000008", "customer_id": "MF-CUS-0002", "declared_value_inr": 15000, "expected_delivery": "2026-03-18", "delivered_at": "2026-03-18"}

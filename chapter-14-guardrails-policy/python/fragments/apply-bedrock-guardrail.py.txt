@@ -1,0 +1,11 @@
+    response = runtime.apply_guardrail(
+        guardrailIdentifier=guardrail_id,
+        guardrailVersion=version,
+        source=source,
+        content=[{"text": {"text": text}}],
+    )
+    if response["action"] == "NONE":
+        return text
+    if was_blocked(response.get("assessments", [])) or not response.get("outputs"):
+        raise Blocked(source)
+    return "".join(o["text"] for o in response["outputs"])

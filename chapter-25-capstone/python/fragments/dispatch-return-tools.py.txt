@@ -1,0 +1,16 @@
+        for block in message["content"]:
+            if "toolUse" not in block:
+                continue
+            call = block["toolUse"]
+            args = call.get("input", {})
+            if call["name"] == "record_decision":
+                return result(gate(args.get("decision"), failed),
+                              str(args.get("reason", ""))[:300])
+            if call["name"] == "get_shipment":
+                output = {"shipment": shipment, "checks_failed": failed}
+            elif call["name"] == "search_policy":
+                output = {"results": search_policy(args.get("query", ""))}
+            else:
+                output = {"error": "unknown tool"}
+            replies.append({"toolResult": {"toolUseId": call["toolUseId"],
+                                           "content": [{"json": output}]}})

@@ -1,0 +1,1 @@
+{"id": "UC6", "name": "Required fields on the claim form", "scores": {"value": 3, "data": 5, "feasibility": 5, "safety": 5, "adoption": 3}, "gates": {"owner": true, "data_access": true, "human_fallback": true}}

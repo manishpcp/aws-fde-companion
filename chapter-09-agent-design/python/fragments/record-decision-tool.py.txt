@@ -1,0 +1,17 @@
+    @tool
+    def record_decision(claim_id: str, decision: str, reason: str) -> dict:
+        """Record the outcome for the claim you were asked to handle.
+
+        Args:
+            claim_id: The claim you were asked to handle.
+            decision: approved or needs_human.
+            reason: One or two sentences citing policy IDs.
+        """
+        if claim_id != claim_id_in_scope:
+            return {"error": "this run may only decide " + claim_id_in_scope}
+        try:
+            return service.record_decision(
+                claim_id, decision, reason, decided_by="agent",
+                idempotency_key=f"agent-{claim_id}")
+        except (NotFound, Refused) as err:
+            return {"error": str(err)}

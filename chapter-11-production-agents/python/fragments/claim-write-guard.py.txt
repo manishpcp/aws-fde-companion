@@ -1,0 +1,7 @@
+    claim = get_claim(claim_id)
+    if "error" in claim:
+        return claim
+    if decision not in ("approved", "needs_human"):
+        return {"error": "the agent may only record approved or needs_human"}
+    if decision == "approved" and (why := problems(claim)):
+        return {"error": "approval refused", "problems": why}

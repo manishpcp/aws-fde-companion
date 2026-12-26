@@ -1,0 +1,2 @@
+        if decided_by == "agent" and decision == "rejected":
+            raise Forbidden("the agent can never reject")

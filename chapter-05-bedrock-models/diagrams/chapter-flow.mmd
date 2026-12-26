@@ -1,0 +1,9 @@
+flowchart TD
+  A[Define the task and correct outcomes] --> B[Shortlist: Region, residency, features]
+  B --> C[Run every case several times]
+  C --> D{Any unsafe approval?}
+  D -- Yes --> X[Exclude model]
+  D -- No --> E{Errors or accuracy below threshold?}
+  E -- Yes --> X
+  E -- No --> F[Rank by monthly cost, then p95 latency]
+  F --> G[Recommend, state limits, set retest date]

@@ -1,0 +1,10 @@
+flowchart LR
+  E[Customer email] --> A[Assemble request:<br/>system rules and examples,<br/>then delimited email]
+  S[JSON Schema] --> A
+  A --> M[Bedrock Converse]
+  M --> R{Stop reason is end_turn?}
+  R -- no --> H[Person handles it]
+  R -- yes --> V{Schema and business checks pass?}
+  V -- yes --> C[Extracted record]
+  V -- no, first time --> F[Send errors back once] --> M
+  V -- no, second time --> H

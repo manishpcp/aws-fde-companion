@@ -1,0 +1,11 @@
+flowchart TD
+    E[FDE laptop: Kiro, AWS CLI, Terraform] --> S[IAM Identity Center sign-in]
+    S --> A[Admin role: deploys guardrails]
+    S --> D[Developer role: daily work]
+    A --> T[Terraform]
+    T --> D
+    T --> B[AWS Budgets and budget action]
+    P[Permissions boundary] -. caps .-> D
+    D --> M[Amazon Bedrock model]
+    B -. email alert .-> E
+    B -. attaches deny policy at 100 percent .-> D

@@ -1,0 +1,4 @@
+    if decision not in ("approved", "needs_human"):
+        return {"error": "403 the agent may only approve or escalate"}
+    if decision == "approved" and (claim["amount_inr"] > LIMIT_INR or not eligible(claim)):
+        return {"error": "403 outside agent authority (POL-04); use needs_human"}
