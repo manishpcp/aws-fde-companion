@@ -2,7 +2,7 @@
 
 Code, commands, diagrams and reference examples from **AWS Forward Deployed Engineer: The Complete Engineering Handbook** (December 2026 technical revision).
 
-Start with a chapter below. Its README identifies each listing by the book section and line number. The [manifest](manifest.csv) indexes all listing extracts. The line numbers refer to `ebook.md` with SHA-256 `B55AC5E34337437BFEA6EF70F17831533265708066EE200DB290ABCDD810FC22`.
+Start with a chapter below. Its README identifies each listing by the book section and line number. The [manifest](manifest.csv) indexes all listing extracts. The line numbers refer to `ebook.md` with SHA-256 `C365F3E6D6612C77F4E5ED8F448C310247CAE00F59D1681271D7F7861FBC660D`.
 
 Clone this repository:
 
