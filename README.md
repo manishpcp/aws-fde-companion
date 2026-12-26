@@ -1,25 +1,36 @@
-# AWS Forward Deployed Engineer companion code
+# AWS Forward Deployed Engineer: The Complete Engineering Handbook – Companion Code
 
-Code, commands, diagrams and reference examples from **AWS Forward Deployed Engineer: A Complete Guide**.
+Code, commands, diagrams and reference examples from **AWS Forward Deployed Engineer: The Complete Engineering Handbook** (December 2026 technical revision).
 
-Start with a chapter below. Its README identifies each listing by the book section and line
-number. The [manifest](manifest.csv) indexes all 380 listings. The line numbers refer to
-`ebook.md` with SHA-256 `F0C081EAAD9D7AA24E41A1E101F183408800FE93AC28E96DF48D3A008D6EEDBB`.
+Start with a chapter below. Its README identifies each listing by the book section and line number. The [manifest](manifest.csv) indexes all listing extracts. The line numbers refer to `ebook.md` with SHA-256 `2B30FC8E2CB119CD335A071D037476E1D752599C2F5C1C5D7BCF43A9BF327BA5`.
+
+Clone this repository:
+
+```bash
+git clone https://github.com/manishpcp/aws-fde-companion.git
+cd aws-fde-companion
+```
 
 ## Running the examples
 
-Chapters 1-24 contain the listings printed in the book. A Python listing can depend on imports,
-helpers or fixtures described in its chapter. Context-dependent fragments use `.py.txt`.
-Terraform excerpts use `.hcl` so Terraform does not load them as deployable configurations.
-Read through the commands in `commands.md` before running them. AWS steps can create billable resources.
+Chapters 1–24 contain the listings printed in the book. These are reference code excerpts, commands and architectural diagrams extracted from the manuscript. They are not complete standalone lab projects — Chapters 1–24 do not include Makefiles, starter/solution applications, or unit tests in this release. Use them as reference implementations alongside the book.
 
-The runnable capstone, updated from the supplied archive, is available under [Chapter 25 lab](chapter-25-capstone/lab/README.md).
-Run `make setup` and `make test` from that lab directory for the offline suite.
-See its README for sandbox deployment and cleanup.
+The runnable capstone, updated from the supplied archive, is available under [Chapter 25 lab](chapter-25-capstone/lab/README.md). Chapter 25 is the complete runnable lab with starter code, solution code, tests, Terraform and data.
+
+Run `make setup` and `make test` from `chapter-25-capstone/lab/` for the offline suite. See its README for sandbox deployment and cleanup.
 
 ## Offline regression checks
 
 `python -m pip install -r chapter-25-capstone/lab/requirements-dev.txt` installs the pinned test dependencies. Run `python -m pytest -q chapter-25-capstone/lab/tests` from the repository root. The suite covers grounding, eligibility, canonical-object integrity and canary probe isolation, plus concurrent duplicate request handling in the capstone.
+
+All 7 capstone tests pass offline. No AWS resources are created and no live Bedrock requests are made during these checks.
+
+## Lab availability
+
+| Chapters | Lab status |
+|---|---|
+| 1–24 | Reference listings, commands and examples only. No complete standalone lab projects (no Makefile, starter/solution applications, or unit tests). |
+| 25 | Complete runnable capstone lab at `chapter-25-capstone/lab/`. |
 
 ## Chapters
 
@@ -48,3 +59,11 @@ See its README for sandbox deployment and cleanup.
 23. [Handover and adoption](chapter-23-handover-adoption/README.md)
 24. [The FDE career](chapter-24-fde-career/README.md)
 25. [Capstone: returns processing, two-week deployment from interview to handover](chapter-25-capstone/README.md)
+
+## Support
+
+Report issues, corrections and feedback by opening an issue at [https://github.com/manishpcp/aws-fde-companion/issues](https://github.com/manishpcp/aws-fde-companion/issues). Include the chapter, listing ID or file path, companion revision, tool versions and a scrubbed error message.
+
+## Licence
+
+Companion code is licensed under the [MIT License](LICENSE). The ebook manuscript is copyright © 2026 Manish Kumar, all rights reserved.
