@@ -1,6 +1,10 @@
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from threading import Barrier, Lock
+
+from botocore.exceptions import ClientError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / os.environ.get("SRC", "solution")))
@@ -38,7 +42,7 @@ class FakeTable:
     def __init__(self):
         self.items = {}
 
-    def get_item(self, Key):
+    def get_item(self, Key, ConsistentRead=False):
         item = self.items.get(Key["return_id"])
         return {"Item": item} if item else {}
 
@@ -85,3 +89,38 @@ def test_replay_does_not_call_model_twice(monkeypatch):
 def test_policy_search():
     ids = [hit["policy_id"] for hit in agent.search_policy("return delivery")]
     assert "RET-01" in ids
+
+
+def test_simultaneous_requests_return_the_single_saved_decision(monkeypatch):
+    class ConditionalTable(FakeTable):
+        lock = Lock()
+
+        def put_item(self, Item, ConditionExpression):
+            assert ConditionExpression == "attribute_not_exists(return_id)"
+            with self.lock:
+                if Item["return_id"] in self.items:
+                    raise ClientError(
+                        {"Error": {"Code": "ConditionalCheckFailedException"}},
+                        "PutItem")
+                super().put_item(Item)
+
+    first_reads_done = Barrier(2)
+
+    class ConcurrentBedrock(FakeBedrock):
+        def converse(self, **kwargs):
+            first_reads_done.wait(timeout=5)
+            return super().converse(**kwargs)
+
+    monkeypatch.setenv("MODEL_ID", "test-model")
+    table = ConditionalTable()
+    event = {"return_id": "MF-RET-000001"}
+
+    def invoke():
+        return handler.handler(event, None, ConcurrentBedrock(), table)
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(lambda _: invoke(), range(2)))
+
+    assert len(table.items) == 1
+    assert sorted(result["replayed"] for result in results) == [False, True]
+    assert {result["decision"] for result in results} == {"approved"}

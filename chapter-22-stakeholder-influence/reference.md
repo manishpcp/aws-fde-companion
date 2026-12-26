@@ -4,7 +4,7 @@ Chapter 22. Reference examples from the manuscript.
 
 ## Listing 08
 
-22.3 Lab: build an ROI calculator / Expected result. `ebook.md` lines 10378-10392.
+22.3 Lab: build an ROI calculator / Expected result. `ebook.md` lines 10556-10570.
 
 ```text
 | Scenario | Hours saved/month | Net INR/month | 36-month INR | Payback |

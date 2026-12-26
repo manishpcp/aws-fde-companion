@@ -4,7 +4,7 @@ Chapter 9. Review the source section and prerequisites before running any comman
 
 ## Listing 02
 
-9.3 Lab: build a bounded claims agent / Step 1: set up. `ebook.md` lines 4123-4125.
+9.3 Lab: build a bounded claims agent / Step 1: set up. `ebook.md` lines 4218-4220.
 
 ```bash
 cp .env.example .env
@@ -14,7 +14,7 @@ make test
 
 ## Listing 05
 
-9.3 Lab: build a bounded claims agent / Step 3: deploy. `ebook.md` lines 4160-4160.
+9.3 Lab: build a bounded claims agent / Step 3: deploy. `ebook.md` lines 4255-4255.
 
 ```bash
 make deploy
@@ -22,7 +22,7 @@ make deploy
 
 ## Listing 09
 
-9.3 Lab: build a bounded claims agent / Step 6: run the five claims. `ebook.md` lines 4276-4277.
+9.3 Lab: build a bounded claims agent / Step 6: run the five claims. `ebook.md` lines 4371-4372.
 
 ```bash
 make demo CODE=starter
@@ -31,7 +31,7 @@ make demo
 
 ## Listing 11
 
-9.3 Lab: build a bounded claims agent / Expected result. `ebook.md` lines 4306-4308.
+9.3 Lab: build a bounded claims agent / Expected result. `ebook.md` lines 4401-4403.
 
 ```bash
 aws dynamodb get-item --table-name meridian-dev-ch09-claims \
@@ -41,7 +41,7 @@ aws dynamodb get-item --table-name meridian-dev-ch09-claims \
 
 ## Listing 12
 
-9.3 Lab: build a bounded claims agent / Cleanup. `ebook.md` lines 4333-4333.
+9.3 Lab: build a bounded claims agent / Cleanup. `ebook.md` lines 4428-4428.
 
 ```bash
 make destroy

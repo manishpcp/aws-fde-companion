@@ -4,7 +4,7 @@ Chapter 16. Reference examples from the manuscript.
 
 ## Listing 07
 
-16.3 Lab / Step 4: record and attack. `ebook.md` lines 7583-7590.
+16.3 Lab / Step 4: record and attack. `ebook.md` lines 7735-7742.
 
 ```text
 1 MF-CLM-000001 approved

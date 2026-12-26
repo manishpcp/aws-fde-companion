@@ -4,7 +4,7 @@ Code, commands, diagrams and reference examples from **AWS Forward Deployed Engi
 
 Start with a chapter below. Its README identifies each listing by the book section and line
 number. The [manifest](manifest.csv) indexes all 380 listings. The line numbers refer to
-`ebook.md` with SHA-256 `3080646f885ac243102d15b164c491940eee9b253d1ac5465432ba45d31d69a8`.
+`ebook.md` with SHA-256 `F0C081EAAD9D7AA24E41A1E101F183408800FE93AC28E96DF48D3A008D6EEDBB`.
 
 ## Running the examples
 
@@ -13,9 +13,13 @@ helpers or fixtures described in its chapter. Context-dependent fragments use `.
 Terraform excerpts use `.hcl` so Terraform does not load them as deployable configurations.
 Read through the commands in `commands.md` before running them. AWS steps can create billable resources.
 
-The original runnable capstone is available under [Chapter 25 lab](chapter-25-capstone/lab/README.md).
+The runnable capstone, updated from the supplied archive, is available under [Chapter 25 lab](chapter-25-capstone/lab/README.md).
 Run `make setup` and `make test` from that lab directory for the offline suite.
 See its README for sandbox deployment and cleanup.
+
+## Offline regression checks
+
+`python -m pip install -r chapter-25-capstone/lab/requirements-dev.txt` installs the pinned test dependencies. Run `python -m pytest -q chapter-25-capstone/lab/tests` from the repository root. The suite covers grounding, eligibility, canonical-object integrity and canary probe isolation, plus concurrent duplicate request handling in the capstone.
 
 ## Chapters
 

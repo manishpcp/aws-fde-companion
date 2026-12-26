@@ -4,7 +4,7 @@ Chapter 7. Reference examples from the manuscript.
 
 ## Listing 17
 
-7.3 Lab / Expected result. `ebook.md` lines 3311-3320.
+7.3 Lab / Expected result. `ebook.md` lines 3398-3407.
 
 ```text
 method     hit@1  hit@3  mrr

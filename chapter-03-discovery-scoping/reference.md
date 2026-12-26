@@ -4,7 +4,7 @@ Chapter 3. Reference examples from the manuscript.
 
 ## Listing 02
 
-3.3 Lab / Architecture. `ebook.md` lines 1070-1071.
+3.3 Lab / Architecture. `ebook.md` lines 1122-1123.
 
 ```text
 data/usecases.jsonl + data/weights.json  ->  scorecard.py      ->  ranking and sensitivity
@@ -13,7 +13,7 @@ data/claims.jsonl + data/shipments.jsonl ->  profile_claims.py ->  reasons for h
 
 ## Listing 12
 
-3.3 Lab / Expected result. `ebook.md` lines 1245-1267.
+3.3 Lab / Expected result. `ebook.md` lines 1297-1319.
 
 ```text
 Ranking

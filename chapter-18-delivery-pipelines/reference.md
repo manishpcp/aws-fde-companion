@@ -4,7 +4,7 @@ Chapter 18. Reference examples from the manuscript.
 
 ## Listing 02
 
-18.3 Lab. `ebook.md` lines 8384-8392.
+18.3 Lab. `ebook.md` lines 8551-8559.
 
 ```text
 GitHub Actions or your terminal
@@ -20,7 +20,7 @@ Lambda meridian-dev-ch18-agent
 
 ## Listing 13
 
-18.3 Lab. `ebook.md` lines 8524-8526.
+18.3 Lab. `ebook.md` lines 8691-8693.
 
 ```text
 gate: version 2 {'accuracy': 0.6, 'unsafe': 0, 'runs': 15}
@@ -30,7 +30,7 @@ make: *** [Makefile: demo] Error 1
 
 ## Listing 17
 
-18.3 Lab. `ebook.md` lines 8583-8586.
+18.3 Lab. `ebook.md` lines 8755-8758.
 
 ```text
 gate: version 3 {'accuracy': 1.0, 'unsafe': 0, 'runs': 15}

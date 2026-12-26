@@ -4,7 +4,7 @@ Chapter 1. Reference examples from the manuscript.
 
 ## Listing 02
 
-1.3 Lab / Architecture. `ebook.md` lines 163-171.
+1.3 Lab / Architecture. `ebook.md` lines 207-215.
 
 ```text
 fde-aws-01-fde-role/
@@ -20,7 +20,7 @@ fde-aws-01-fde-role/
 
 ## Listing 13
 
-1.3 Lab / Expected result. `ebook.md` lines 357-358.
+1.3 Lab / Expected result. `ebook.md` lines 401-402.
 
 ```text
 Gaps: 8 of 12 skills. Top priorities: T1, A3, C1

@@ -4,7 +4,7 @@ Chapter 7. Review the source section and prerequisites before running any comman
 
 ## Listing 02
 
-7.3 Lab / Steps / Step 1: Clone and set up. `ebook.md` lines 3101-3103.
+7.3 Lab / Steps / Step 1: Clone and set up. `ebook.md` lines 3188-3190.
 
 ```bash
 cd fde-aws-07-rag
@@ -14,7 +14,7 @@ make setup
 
 ## Listing 03
 
-7.3 Lab / Steps / Step 1: Clone and set up. `ebook.md` lines 3109-3112.
+7.3 Lab / Steps / Step 1: Clone and set up. `ebook.md` lines 3196-3199.
 
 ```bash
 AWS_REGION=us-east-1
@@ -25,7 +25,7 @@ GENERATION_MODEL_ID=us.amazon.nova-2-lite-v1:0
 
 ## Listing 07
 
-7.3 Lab / Steps / Step 5: Deploy and ingest. `ebook.md` lines 3159-3159.
+7.3 Lab / Steps / Step 5: Deploy and ingest. `ebook.md` lines 3246-3246.
 
 ```bash
 make deploy
@@ -33,7 +33,7 @@ make deploy
 
 ## Listing 12
 
-7.3 Lab / Steps / Step 9: Check your work offline. `ebook.md` lines 3244-3244.
+7.3 Lab / Steps / Step 9: Check your work offline. `ebook.md` lines 3331-3331.
 
 ```bash
 make test
@@ -41,7 +41,7 @@ make test
 
 ## Listing 15
 
-7.3 Lab / Steps / Step 11: Run the comparison. `ebook.md` lines 3283-3283.
+7.3 Lab / Steps / Step 11: Run the comparison. `ebook.md` lines 3370-3370.
 
 ```bash
 make demo
@@ -49,7 +49,7 @@ make demo
 
 ## Listing 18
 
-7.3 Lab / Cleanup. `ebook.md` lines 3344-3344.
+7.3 Lab / Cleanup. `ebook.md` lines 3431-3431.
 
 ```bash
 make destroy

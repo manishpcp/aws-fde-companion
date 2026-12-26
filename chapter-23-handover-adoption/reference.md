@@ -4,7 +4,7 @@ Chapter 23. Reference examples from the manuscript.
 
 ## Listing 09
 
-23.3 Lab / Step 5: run the pause and resume drill. `ebook.md` lines 10829-10829.
+23.3 Lab / Step 5: run the pause and resume drill. `ebook.md` lines 11011-11011.
 
 ```text
 paused=(409, 'under_review') resumed=(200, 'approved') passed=True
@@ -12,7 +12,7 @@ paused=(409, 'under_review') resumed=(200, 'approved') passed=True
 
 ## Listing 10
 
-23.3 Lab / Step 6: review the runbook for the fault. `ebook.md` lines 10841-10867.
+23.3 Lab / Step 6: review the runbook for the fault. `ebook.md` lines 11023-11049.
 
 ```markdown
 # Runbook: decision errors
@@ -46,7 +46,7 @@ infrastructure administrator. Do not edit resources by hand.
 
 ## Listing 12
 
-23.3 Lab / Step 7: inject a fault. `ebook.md` lines 10887-10887.
+23.3 Lab / Step 7: inject a fault. `ebook.md` lines 11069-11069.
 
 ```text
 fault injected, API returned 500
@@ -54,7 +54,7 @@ fault injected, API returned 500
 
 ## Listing 16
 
-23.3 Lab / Step 9: pass the readiness gate. `ebook.md` lines 10927-10928.
+23.3 Lab / Step 9: pass the readiness gate. `ebook.md` lines 11109-11110.
 
 ```text
 decision-error-alarm: no passed drill by a customer operator
@@ -63,7 +63,7 @@ claims-api: no passed drill by a customer operator
 
 ## Listing 17
 
-23.3 Lab / Step 9: pass the readiness gate. `ebook.md` lines 10936-10936.
+23.3 Lab / Step 9: pass the readiness gate. `ebook.md` lines 11118-11118.
 
 ```text
 READY: every component is owned and drilled

@@ -4,7 +4,7 @@ Chapter 14. Reference examples from the manuscript.
 
 ## Listing 12
 
-14.3 Lab / Step 8: enforce. `ebook.md` lines 6633-6634.
+14.3 Lab / Step 8: enforce. `ebook.md` lines 6767-6768.
 
 ```text
 MF-CLM-000002 rejected -> denied by gateway policy
@@ -13,7 +13,7 @@ MF-CLM-000006 approved -> {'error': '403 outside agent authority (POL-04); use n
 
 ## Listing 14
 
-14.3 Lab / Step 9: run the agent. `ebook.md` lines 6648-6650.
+14.3 Lab / Step 9: run the agent. `ebook.md` lines 6782-6784.
 
 ```text
 MF-CLM-000001 answered approved

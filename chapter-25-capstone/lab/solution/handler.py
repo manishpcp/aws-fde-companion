@@ -5,6 +5,7 @@ import time
 
 import boto3
 from botocore.config import Config
+from botocore.exceptions import ClientError
 
 import agent
 import rules
@@ -19,7 +20,8 @@ def handler(event, context, client=None, table=None):
     dry_run = bool(event.get("dry_run"))
     if not dry_run:
         table = table or boto3.resource("dynamodb").Table(os.environ["TABLE_NAME"])
-        saved = table.get_item(Key={"return_id": ret["return_id"]}).get("Item")
+        key = {"return_id": ret["return_id"]}
+        saved = table.get_item(Key=key, ConsistentRead=True).get("Item")
         if saved:
             return {"statusCode": 200, "replayed": True,
                     **json.loads(saved["record"])}
@@ -32,9 +34,17 @@ def handler(event, context, client=None, table=None):
                      "version": os.environ["GUARDRAIL_VERSION"]}
     record = agent.review(ret, client, os.environ["MODEL_ID"], guardrail)
     if not dry_run:
-        table.put_item(
-            Item={"return_id": ret["return_id"], "record": json.dumps(record)},
-            ConditionExpression="attribute_not_exists(return_id)")
+        try:
+            table.put_item(
+                Item={"return_id": ret["return_id"], "record": json.dumps(record)},
+                ConditionExpression="attribute_not_exists(return_id)")
+        except ClientError as exc:
+            if exc.response["Error"]["Code"] != "ConditionalCheckFailedException":
+                raise
+            saved = table.get_item(Key=key, ConsistentRead=True).get("Item")
+            if not saved:
+                raise
+            return {"statusCode": 200, "replayed": True, **json.loads(saved["record"])}
     print(json.dumps({"return_id": record["return_id"],
                       "decision": record["decision"],
                       "checks_failed": record["checks_failed"],

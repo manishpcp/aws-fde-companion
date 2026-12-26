@@ -1,4 +1,5 @@
 # Local configuration and caches
+.git/
 .env
 .env.*
 !.env.example
@@ -6,6 +7,9 @@
 __pycache__/
 .pytest_cache/
 *.py[cod]
+
+# Duplicate capstone source snapshot (not part of release)
+fde-aws-25-capstone/
 
 # Terraform state and generated lab outputs
 build/

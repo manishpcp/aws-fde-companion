@@ -4,7 +4,7 @@ Chapter 11. Reference examples from the manuscript.
 
 ## Listing 13
 
-11.3 Lab: deploy to AgentCore Runtime with Memory / Expected result. `ebook.md` lines 5194-5204.
+11.3 Lab: deploy to AgentCore Runtime with Memory / Expected result. `ebook.md` lines 5295-5305.
 
 ```text
 [handler-sam]  Handle claim MF-CLM-000001.

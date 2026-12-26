@@ -4,7 +4,7 @@ Chapter 20. Reference examples from the manuscript.
 
 ## Listing 03
 
-20.3 Lab / Step 1: Set up. `ebook.md` lines 9348-9351.
+20.3 Lab / Step 1: Set up. `ebook.md` lines 9526-9529.
 
 ```text
 AWS_REGION=us-east-1
@@ -15,7 +15,7 @@ MODEL_LARGE_ID=us.amazon.nova-2-lite-v1:0
 
 ## Listing 13
 
-20.3 Lab / Expected result. `ebook.md` lines 9515-9519.
+20.3 Lab / Expected result. `ebook.md` lines 9693-9697.
 
 ```text
 variant   accuracy  unsafe  calls  cache_read  cost_per_claim_usd

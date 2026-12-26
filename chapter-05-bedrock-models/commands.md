@@ -4,7 +4,7 @@ Chapter 5. Review the source section and prerequisites before running any comman
 
 ## Listing 02
 
-5.3 Lab / Step 1: Set up and test offline. `ebook.md` lines 2074-2076.
+5.3 Lab / Step 1: Set up and test offline. `ebook.md` lines 2134-2136.
 
 ```bash
 cd fde-aws-05-bedrock-models
@@ -14,7 +14,7 @@ make test
 
 ## Listing 03
 
-5.3 Lab / Step 1: Set up and test offline. `ebook.md` lines 2084-2087.
+5.3 Lab / Step 1: Set up and test offline. `ebook.md` lines 2144-2147.
 
 ```bash
 AWS_REGION=us-east-1
@@ -25,7 +25,7 @@ MODEL_ID_C=us.anthropic.claude-sonnet-5-6
 
 ## Listing 04
 
-5.3 Lab / Step 2: Enable first use. `ebook.md` lines 2095-2100.
+5.3 Lab / Step 2: Enable first use. `ebook.md` lines 2155-2160.
 
 ```bash
 set -a; . ./.env; set +a
@@ -38,7 +38,7 @@ done
 
 ## Listing 05
 
-5.3 Lab / Step 4: Deploy the profiles and role. `ebook.md` lines 2124-2124.
+5.3 Lab / Step 4: Deploy the profiles and role. `ebook.md` lines 2184-2184.
 
 ```bash
 make deploy
@@ -46,7 +46,7 @@ make deploy
 
 ## Listing 07
 
-5.3 Lab / Step 4: Deploy the profiles and role. `ebook.md` lines 2144-2146.
+5.3 Lab / Step 4: Deploy the profiles and role. `ebook.md` lines 2204-2206.
 
 ```bash
 aws bedrock list-inference-profiles --region "$AWS_REGION" \
@@ -56,7 +56,7 @@ aws bedrock list-inference-profiles --region "$AWS_REGION" \
 
 ## Listing 12
 
-5.3 Lab / Step 8: Run the benchmark. `ebook.md` lines 2236-2236.
+5.3 Lab / Step 8: Run the benchmark. `ebook.md` lines 2296-2296.
 
 ```bash
 make demo
@@ -64,7 +64,7 @@ make demo
 
 ## Listing 13
 
-5.3 Lab / Step 8: Run the benchmark. `ebook.md` lines 2244-2245.
+5.3 Lab / Step 8: Run the benchmark. `ebook.md` lines 2304-2305.
 
 ```bash
 make test IMPL=starter
@@ -73,7 +73,7 @@ make demo IMPL=starter
 
 ## Listing 14
 
-5.3 Lab / Cleanup. `ebook.md` lines 2289-2290.
+5.3 Lab / Cleanup. `ebook.md` lines 2349-2350.
 
 ```bash
 make destroy

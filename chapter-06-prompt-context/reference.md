@@ -4,7 +4,7 @@ Chapter 6. Reference examples from the manuscript.
 
 ## Listing 03
 
-6.3 Lab: build a claims extractor / Step 1: set up. `ebook.md` lines 2534-2536.
+6.3 Lab: build a claims extractor / Step 1: set up. `ebook.md` lines 2594-2596.
 
 ```text
 AWS_REGION=us-east-1
@@ -14,7 +14,7 @@ CACHE_MODEL_ID=us.anthropic.claude-haiku-5-5
 
 ## Listing 07
 
-6.3 Lab: build a claims extractor / Step 5: run the weak prompt. `ebook.md` lines 2631-2632.
+6.3 Lab: build a claims extractor / Step 5: run the weak prompt. `ebook.md` lines 2714-2715.
 
 ```text
 You help a logistics company. Read the email and return the claim details as JSON
@@ -23,7 +23,7 @@ with claim_type, shipment_id, amount_inr, description and missing_information.
 
 ## Listing 09
 
-6.3 Lab: build a claims extractor / Step 6: improve the prompt. `ebook.md` lines 2646-2699.
+6.3 Lab: build a claims extractor / Step 6: improve the prompt. `ebook.md` lines 2729-2782.
 
 ```text
 You extract claim details from customer emails for Meridian Freight, a logistics
@@ -84,7 +84,7 @@ does not say what went wrong.", "missing_information": ["claim_type",
 
 ## Listing 15
 
-6.3 Lab: build a claims extractor / Step 9: observe caching. `ebook.md` lines 2791-2792.
+6.3 Lab: build a claims extractor / Step 9: observe caching. `ebook.md` lines 2874-2875.
 
 ```text
 EML-001 input 60 cache_write 700 cache_read 0

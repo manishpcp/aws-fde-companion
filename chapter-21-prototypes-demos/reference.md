@@ -4,7 +4,7 @@ Chapter 21. Reference examples from the manuscript.
 
 ## Listing 02
 
-21.3 Lab / Architecture. `ebook.md` lines 9781-9786.
+21.3 Lab / Architecture. `ebook.md` lines 9959-9964.
 
 ```text
 Browser -> web server on 127.0.0.1:8021 (your laptop)
@@ -17,7 +17,7 @@ Browser -> web server on 127.0.0.1:8021 (your laptop)
 
 ## Listing 04
 
-21.3 Lab / Step 1: Set up. `ebook.md` lines 9815-9817.
+21.3 Lab / Step 1: Set up. `ebook.md` lines 9993-9995.
 
 ```text
 AWS_REGION=us-east-1
@@ -27,7 +27,7 @@ DEMO_MODE=live
 
 ## Listing 12
 
-21.3 Lab / Step 5: Rehearse. `ebook.md` lines 9937-9941.
+21.3 Lab / Step 5: Rehearse. `ebook.md` lines 10115-10119.
 
 ```text
 MF-CLM-000001 approved     live model       ok

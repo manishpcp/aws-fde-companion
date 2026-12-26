@@ -4,7 +4,7 @@ Chapter 9. Reference examples from the manuscript.
 
 ## Listing 03
 
-9.3 Lab: build a bounded claims agent / Step 1: set up. `ebook.md` lines 4131-4132.
+9.3 Lab: build a bounded claims agent / Step 1: set up. `ebook.md` lines 4226-4227.
 
 ```text
 AWS_REGION=us-east-1
@@ -13,7 +13,7 @@ MODEL_ID=us.amazon.nova-2-lite-v1:0
 
 ## Listing 10
 
-9.3 Lab: build a bounded claims agent / Expected result. `ebook.md` lines 4287-4292.
+9.3 Lab: build a bounded claims agent / Expected result. `ebook.md` lines 4382-4387.
 
 ```text
 MF-CLM-000001  approved      PASS

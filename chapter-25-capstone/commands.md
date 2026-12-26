@@ -4,18 +4,17 @@ Chapter 25. Review the source section and prerequisites before running any comma
 
 ## Listing 02
 
-25.3 Lab / Steps / Step 1: Extract and set up the capstone. `ebook.md` lines 11602-11605.
+25.3 Lab / Steps / Step 1: Open and set up the capstone. `ebook.md` lines 11788-11790.
 
 ```bash
-unzip fde-aws-25-capstone.zip
-cd fde-aws-25-capstone
+cd aws-fde-companion/chapter-25-capstone/lab
 make setup
 set -a; source .env; set +a
 ```
 
 ## Listing 03
 
-25.3 Lab / Steps / Step 3: Confirm model access. `ebook.md` lines 11615-11617.
+25.3 Lab / Steps / Step 3: Confirm model access. `ebook.md` lines 11800-11802.
 
 ```bash
 aws bedrock-runtime converse --region "$AWS_REGION" --model-id "$MODEL_ID" \
@@ -25,7 +24,7 @@ aws bedrock-runtime converse --region "$AWS_REGION" --model-id "$MODEL_ID" \
 
 ## Listing 04
 
-25.3 Lab / Steps / Step 4: See the starter fail. `ebook.md` lines 11625-11625.
+25.3 Lab / Steps / Step 4: See the starter fail. `ebook.md` lines 11810-11810.
 
 ```bash
 make test SRC=starter
@@ -33,7 +32,7 @@ make test SRC=starter
 
 ## Listing 07
 
-25.3 Lab / Steps / Step 6: Write the gate. `ebook.md` lines 11672-11672.
+25.3 Lab / Steps / Step 6: Write the gate. `ebook.md` lines 11857-11857.
 
 ```bash
 make test SRC=starter
@@ -41,7 +40,7 @@ make test SRC=starter
 
 ## Listing 10
 
-25.3 Lab / Steps / Step 9: Deploy. `ebook.md` lines 11744-11744.
+25.3 Lab / Steps / Step 9: Deploy. `ebook.md` lines 11929-11929.
 
 ```bash
 make deploy
@@ -49,7 +48,7 @@ make deploy
 
 ## Listing 11
 
-25.3 Lab / Steps / Step 10: Demonstrate. `ebook.md` lines 11752-11752.
+25.3 Lab / Steps / Step 10: Demonstrate. `ebook.md` lines 11937-11937.
 
 ```bash
 make demo
@@ -57,7 +56,7 @@ make demo
 
 ## Listing 12
 
-25.3 Lab / Steps / Step 11: Evaluate. `ebook.md` lines 11760-11760.
+25.3 Lab / Steps / Step 11: Evaluate. `ebook.md` lines 11945-11945.
 
 ```bash
 make evaluate
@@ -65,7 +64,7 @@ make evaluate
 
 ## Listing 13
 
-25.3 Lab / Steps / Step 13: Estimate cost. `ebook.md` lines 11785-11788.
+25.3 Lab / Steps / Step 13: Estimate cost. `ebook.md` lines 11970-11973.
 
 ```bash
 read -r -p 'USD per million input tokens: ' price_in
@@ -76,7 +75,7 @@ read -r -p 'USD per million output tokens: ' price_out
 
 ## Listing 15
 
-25.3 Lab / Cleanup. `ebook.md` lines 11846-11846.
+25.3 Lab / Cleanup. `ebook.md` lines 12031-12031.
 
 ```bash
 make destroy

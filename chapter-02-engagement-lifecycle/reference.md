@@ -4,7 +4,7 @@ Chapter 2. Reference examples from the manuscript.
 
 ## Listing 02
 
-2.3 Lab. `ebook.md` lines 607-610.
+2.3 Lab. `ebook.md` lines 655-658.
 
 ```text
 starter/charter.json  -->  charter_check.py  -->  PASS or list of gaps
@@ -15,7 +15,7 @@ starter/charter.json  -->  charter_check.py  -->  PASS or list of gaps
 
 ## Listing 03
 
-2.3 Lab. `ebook.md` lines 620-623.
+2.3 Lab. `ebook.md` lines 668-671.
 
 ```text
 starter/   charter.json and charter_check.py with TODOs
@@ -26,7 +26,7 @@ docs/      architecture.md, artifact.md, charter-template.md
 
 ## Listing 06
 
-2.3 Lab / Step 2: run the incomplete charter. `ebook.md` lines 656-658.
+2.3 Lab / Step 2: run the incomplete charter. `ebook.md` lines 704-706.
 
 ```text
 FAIL: 2 problem(s)
@@ -36,7 +36,7 @@ FAIL: 2 problem(s)
 
 ## Listing 12
 
-2.3 Lab / Step 7: challenge the draft (optional). `ebook.md` lines 754-758.
+2.3 Lab / Step 7: challenge the draft (optional). `ebook.md` lines 802-806.
 
 ```text
 Review this engagement charter as a sceptical sponsor.
@@ -48,7 +48,7 @@ Treat every suggestion as a question for me to check.
 
 ## Listing 14
 
-2.3 Lab / Step 8: render and read. `ebook.md` lines 776-778.
+2.3 Lab / Step 8: render and read. `ebook.md` lines 824-826.
 
 ```text
 PASS: charter is complete
@@ -58,7 +58,7 @@ Wrote charter.md
 
 ## Listing 15
 
-2.3 Lab / Step 9: break it on purpose. `ebook.md` lines 790-791.
+2.3 Lab / Step 9: break it on purpose. `ebook.md` lines 838-839.
 
 ```text
 FAIL: 1 problem(s)

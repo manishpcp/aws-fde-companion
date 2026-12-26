@@ -4,7 +4,7 @@ Chapter 19. Reference examples from the manuscript.
 
 ## Listing 07
 
-19.3 Lab / Step 3: Read the guard and the failure path. `ebook.md` lines 8980-8985.
+19.3 Lab / Step 3: Read the guard and the failure path. `ebook.md` lines 9158-9163.
 
 ```text
 except Exception as error:  # excerpt from the tool dispatch error branch

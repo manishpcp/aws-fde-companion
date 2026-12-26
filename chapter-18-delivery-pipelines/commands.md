@@ -4,7 +4,7 @@ Chapter 18. Review the source section and prerequisites before running any comma
 
 ## Listing 03
 
-18.3 Lab. `ebook.md` lines 8415-8417.
+18.3 Lab. `ebook.md` lines 8582-8584.
 
 ```bash
 cd fde-aws-18-delivery-pipelines
@@ -14,7 +14,7 @@ make setup
 
 ## Listing 04
 
-18.3 Lab. `ebook.md` lines 8423-8423.
+18.3 Lab. `ebook.md` lines 8590-8590.
 
 ```bash
 make test
@@ -22,7 +22,7 @@ make test
 
 ## Listing 07
 
-18.3 Lab. `ebook.md` lines 8471-8471.
+18.3 Lab. `ebook.md` lines 8638-8638.
 
 ```bash
 make deploy
@@ -30,7 +30,7 @@ make deploy
 
 ## Listing 09
 
-18.3 Lab. `ebook.md` lines 8490-8493.
+18.3 Lab. `ebook.md` lines 8657-8660.
 
 ```bash
 aws lambda invoke --function-name meridian-dev-ch18-agent --qualifier live \
@@ -41,7 +41,7 @@ cat out.json
 
 ## Listing 11
 
-18.3 Lab. `ebook.md` lines 8507-8507.
+18.3 Lab. `ebook.md` lines 8674-8674.
 
 ```bash
 make demo PROMPT=v2
@@ -49,7 +49,7 @@ make demo PROMPT=v2
 
 ## Listing 14
 
-18.3 Lab. `ebook.md` lines 8534-8534.
+18.3 Lab. `ebook.md` lines 8701-8701.
 
 ```bash
 make demo PROMPT=v3
@@ -57,7 +57,7 @@ make demo PROMPT=v3
 
 ## Listing 18
 
-18.3 Lab. `ebook.md` lines 8594-8597.
+18.3 Lab. `ebook.md` lines 8766-8769.
 
 ```bash
 aws lambda list-versions-by-function --function-name meridian-dev-ch18-agent \
@@ -68,7 +68,7 @@ aws lambda update-alias --function-name meridian-dev-ch18-agent --name live \
 
 ## Listing 20
 
-18.3 Lab. `ebook.md` lines 8657-8657.
+18.3 Lab. `ebook.md` lines 8831-8831.
 
 ```bash
 make destroy

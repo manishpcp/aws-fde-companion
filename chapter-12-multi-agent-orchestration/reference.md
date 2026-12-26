@@ -4,7 +4,7 @@ Chapter 12. Reference examples from the manuscript.
 
 ## Listing 03
 
-12.3 Lab / Step 1: Set up. `ebook.md` lines 5511-5512.
+12.3 Lab / Step 1: Set up. `ebook.md` lines 5616-5617.
 
 ```text
 AWS_REGION=us-east-1
@@ -13,7 +13,7 @@ MODEL_ID=us.amazon.nova-2-lite-v1:0
 
 ## Listing 14
 
-12.3 Lab / Expected result. `ebook.md` lines 5694-5708.
+12.3 Lab / Expected result. `ebook.md` lines 5799-5813.
 
 ```text
 MF-CLM-000001  approved    triage > fraud_check > approval
@@ -35,7 +35,7 @@ MF-CLM-000006  INR  12000  Fraud check: earlier claim MF-CLM-000001 on the same 
 
 ## Listing 18
 
-12.4 Customer artifact / Meridian claims: workflow and approval matrix. `ebook.md` lines 5758-5764.
+12.4 Customer artifact / Meridian claims: workflow and approval matrix. `ebook.md` lines 5863-5869.
 
 ```text
 Claim received

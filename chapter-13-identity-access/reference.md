@@ -4,7 +4,7 @@ Chapter 13. Reference examples from the manuscript.
 
 ## Listing 11
 
-13.3 Lab / Expected result. `ebook.md` lines 6227-6236.
+13.3 Lab / Expected result. `ebook.md` lines 6357-6366.
 
 ```text
 1 sam    approve MF-CLM-000001           200 approved_within_limit
